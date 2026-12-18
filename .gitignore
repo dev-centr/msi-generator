@@ -1,2 +1,11 @@
 node_modules/
 .dub/
+*.exe
+*.pdb
+*.lib
+*.obj
+*.dll
+*.exp
+*.ilk
+bin/
+build/

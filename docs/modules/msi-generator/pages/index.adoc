@@ -1,8 +1,12 @@
 = MSI/MSIX Generator
 :description: Pure-D MSI and MSIX packaging without WiX on the build machine.
 :navtitle: Introduction
+:page-aliases: home::tools/msi-installer-generator.adoc
 
-The MSI/MSIX Generator builds Windows installer packages from a product specification. It runs on Windows, Linux, and macOS while emitting Windows formats.
+The MSI/MSIX Generator builds Windows installer packages from a product specification (JSON spec or CLI flags for simple MSIX cases). It is written in D and runs on Windows, Linux, and macOS while emitting Windows formats.
+
+Repository::
+link:https://github.com/dev-centr/msi-generator[dev-centr/msi-generator] · Releases from link:https://github.com/dev-centr/msi-generator/releases[v0.2.0]
 
 == Maturity
 
@@ -24,5 +28,4 @@ Or use `--spec=` with a JSON product document (see repository `schema/`).
 
 * xref:architecture.adoc[Architecture]
 * xref:distribution.adoc[Distribution]
-* Host UX: link:https://docs.devcentr.org/tools/ibex/[Ibex]
-* Portal: link:https://docs.devcentr.org/home/tools/msi-installer-generator/[MSI Generator overview]
+* Host UX: xref:tools:ibex:index.adoc[Ibex] invokes this binary as the `msi` / `msix` plugins.
